@@ -86,6 +86,7 @@ class Program
 
         Console.WriteLine($"Поиск завершён. Найдено: {foundCount}");
         Console.WriteLine($"Лог сохранён: {logPath}");
+        Console.ReadKey();
     }
 
     private static void DisplayStartupMessage()

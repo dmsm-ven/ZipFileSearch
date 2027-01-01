@@ -38,7 +38,6 @@ class Program
         if (!File.Exists(archivePath) || !archivePath.ToLower().EndsWith(".zip"))
         {
             throw new Exception("missing .zip file path in program args");
-            return;
         }
 
         Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
